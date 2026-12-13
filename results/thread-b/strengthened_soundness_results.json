@@ -1,0 +1,340 @@
+{
+ "theorem2": {
+  "cases": 300,
+  "min_margin_over": 0.00776,
+  "min_margin_under": 0.007105,
+  "failures": 0,
+  "product_case_max_diff": 2.776e-16,
+  "all_equal": {
+   "2": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "3": [
+    1.0,
+    0.25,
+    0.25
+   ],
+   "5": [
+    1.0,
+    0.0625,
+    0.0625
+   ],
+   "8": [
+    1.0,
+    0.007812,
+    0.007812
+   ]
+  }
+ },
+ "lemma": {
+  "separable_max_mixed": 2.22e-15,
+  "separable_max_recon_err": 1.998e-15,
+  "generic_min_mixed": 0.005861,
+  "max_ratio": 1.0,
+  "cases": 400
+ },
+ "proposition3_converse": {
+  "general_max_err": 1.11e-16,
+  "general_min_gap": 0.03089,
+  "local2_max_err": 9.714e-17,
+  "local2_min_gap": 0.03089,
+  "local_noobs_max_err": 2.22e-16,
+  "local_noobs_min_gap": 0.06994,
+  "cases": 150,
+  "three_agent_example": {
+   "mixed_difference_per_obs": 1.0,
+   "ns_max_diff": 4.441e-16,
+   "single_agent_marginals_uniform": true,
+   "eq4_only_diff": 0.25
+  }
+ },
+ "proposition5": {
+  "cases": 300,
+  "violations_new": 0,
+  "violations_chain": 0,
+  "max_ratio_new": 0.949,
+  "max_ratio_linear": 0.949,
+  "second_ineq_violations": 0,
+  "chain_pairs": 2000,
+  "max_ratio_chain_pairs": 1.0,
+  "attaining_example": [
+   {
+    "q": 1.0,
+    "K": 1,
+    "eps": 0.5,
+    "gap": 0.5,
+    "bound": 0.5,
+    "attained": true
+   },
+   {
+    "q": 1.0,
+    "K": 5,
+    "eps": 0.5,
+    "gap": 0.9688,
+    "bound": 0.9688,
+    "attained": true
+   },
+   {
+    "q": 1.0,
+    "K": 50,
+    "eps": 0.5,
+    "gap": 1.0,
+    "bound": 1.0,
+    "attained": true
+   },
+   {
+    "q": 0.5,
+    "K": 1,
+    "eps": 0.25,
+    "gap": 0.25,
+    "bound": 0.25,
+    "attained": true
+   },
+   {
+    "q": 0.5,
+    "K": 5,
+    "eps": 0.25,
+    "gap": 0.7627,
+    "bound": 0.7627,
+    "attained": true
+   },
+   {
+    "q": 0.5,
+    "K": 50,
+    "eps": 0.25,
+    "gap": 1.0,
+    "bound": 1.0,
+    "attained": true
+   },
+   {
+    "q": 0.2,
+    "K": 1,
+    "eps": 0.1,
+    "gap": 0.1,
+    "bound": 0.1,
+    "attained": true
+   },
+   {
+    "q": 0.2,
+    "K": 5,
+    "eps": 0.1,
+    "gap": 0.4095,
+    "bound": 0.4095,
+    "attained": true
+   },
+   {
+    "q": 0.2,
+    "K": 50,
+    "eps": 0.1,
+    "gap": 0.9948,
+    "bound": 0.9948,
+    "attained": true
+   }
+  ],
+  "attaining_example_n_agents": [
+   {
+    "n": 2,
+    "eps_target": 0.3,
+    "q": 0.6,
+    "K": 1,
+    "eps": 0.3,
+    "gap": 0.3,
+    "bound": 0.3,
+    "attained": true
+   },
+   {
+    "n": 2,
+    "eps_target": 0.3,
+    "q": 0.6,
+    "K": 4,
+    "eps": 0.3,
+    "gap": 0.7599,
+    "bound": 0.7599,
+    "attained": true
+   },
+   {
+    "n": 2,
+    "eps_target": 0.3,
+    "q": 0.6,
+    "K": 20,
+    "eps": 0.3,
+    "gap": 0.9992,
+    "bound": 0.9992,
+    "attained": true
+   },
+   {
+    "n": 2,
+    "eps_target": 0.5,
+    "q": 1.0,
+    "K": 1,
+    "eps": 0.5,
+    "gap": 0.5,
+    "bound": 0.5,
+    "attained": true
+   },
+   {
+    "n": 2,
+    "eps_target": 0.5,
+    "q": 1.0,
+    "K": 4,
+    "eps": 0.5,
+    "gap": 0.9375,
+    "bound": 0.9375,
+    "attained": true
+   },
+   {
+    "n": 2,
+    "eps_target": 0.5,
+    "q": 1.0,
+    "K": 20,
+    "eps": 0.5,
+    "gap": 1.0,
+    "bound": 1.0,
+    "attained": true
+   },
+   {
+    "n": 3,
+    "eps_target": 0.7,
+    "q": 0.9333,
+    "K": 1,
+    "eps": 0.7,
+    "gap": 0.7,
+    "bound": 0.7,
+    "attained": true
+   },
+   {
+    "n": 3,
+    "eps_target": 0.7,
+    "q": 0.9333,
+    "K": 4,
+    "eps": 0.7,
+    "gap": 0.9919,
+    "bound": 0.9919,
+    "attained": true
+   },
+   {
+    "n": 3,
+    "eps_target": 0.7,
+    "q": 0.9333,
+    "K": 20,
+    "eps": 0.7,
+    "gap": 1.0,
+    "bound": 1.0,
+    "attained": true
+   },
+   {
+    "n": 5,
+    "eps_target": 0.9,
+    "q": 0.96,
+    "K": 1,
+    "eps": 0.9,
+    "gap": 0.9,
+    "bound": 0.9,
+    "attained": true
+   },
+   {
+    "n": 5,
+    "eps_target": 0.9,
+    "q": 0.96,
+    "K": 4,
+    "eps": 0.9,
+    "gap": 0.9999,
+    "bound": 0.9999,
+    "attained": true
+   },
+   {
+    "n": 5,
+    "eps_target": 0.9,
+    "q": 0.96,
+    "K": 20,
+    "eps": 0.9,
+    "gap": 1.0,
+    "bound": 1.0,
+    "attained": true
+   },
+   {
+    "n": 8,
+    "eps_target": 0.99,
+    "q": 0.9978,
+    "K": 1,
+    "eps": 0.99,
+    "gap": 0.99,
+    "bound": 0.99,
+    "attained": true
+   },
+   {
+    "n": 8,
+    "eps_target": 0.99,
+    "q": 0.9978,
+    "K": 4,
+    "eps": 0.99,
+    "gap": 1.0,
+    "bound": 1.0,
+    "attained": true
+   },
+   {
+    "n": 8,
+    "eps_target": 0.99,
+    "q": 0.9978,
+    "K": 20,
+    "eps": 0.99,
+    "gap": 1.0,
+    "bound": 1.0,
+    "attained": true
+   }
+  ]
+ },
+ "long_run_average": {
+  "t2_cases": 150,
+  "t2_failures": 0,
+  "p3_additive_cost_max_diff": 1.998e-15,
+  "p3_chain_max_diff": 4.441e-16,
+  "p3_general_cost_min_diff": 0.00019,
+  "p3_general_cost_max_diff": 0.03655,
+  "p4_component_cost_max_diff": 2.442e-15,
+  "p4_joint_chain_max_diff": 0.05045,
+  "cases": 150,
+  "no_bound_in_eps_alone": [
+   {
+    "delta": 0.1,
+    "eps": 0.05,
+    "J_exact": 0.3333,
+    "J_per_agent": 0.5
+   },
+   {
+    "delta": 0.01,
+    "eps": 0.005,
+    "J_exact": 0.3333,
+    "J_per_agent": 0.5
+   },
+   {
+    "delta": 0.0001,
+    "eps": 5e-05,
+    "J_exact": 0.3333,
+    "J_per_agent": 0.5
+   }
+  ]
+ },
+ "queue_bound": {
+  "0.6": {
+   "eps": 0.1221,
+   "K": 200,
+   "bound_new": 1.0,
+   "bound_linear": 24.42,
+   "exact": 0.08272,
+   "per_agent": 0.08974,
+   "gap": 0.007019
+  },
+  "0.8": {
+   "eps": 0.1607,
+   "K": 200,
+   "bound_new": 1.0,
+   "bound_linear": 32.15,
+   "exact": 0.484,
+   "per_agent": 0.4629,
+   "gap": 0.02111
+  }
+ }
+}

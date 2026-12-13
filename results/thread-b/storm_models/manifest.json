@@ -1,0 +1,100 @@
+[
+ {
+  "name": "game_n2_noise00_exact",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.052968927775390945,
+  "note": "2 agents, depolarising 0.0, exact joint policy"
+ },
+ {
+  "name": "game_n2_noise00_peragent",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.8483943939208984,
+  "note": "2 agents, depolarising 0.0, per-agent model"
+ },
+ {
+  "name": "game_n2_noise05_exact",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.0961713275302184,
+  "note": "2 agents, depolarising 0.05, exact joint policy"
+ },
+ {
+  "name": "game_n2_noise05_peragent",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.8483943939208971,
+  "note": "2 agents, depolarising 0.05, per-agent model"
+ },
+ {
+  "name": "game_n3_noise00_exact",
+  "states": 1,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.0,
+  "note": "3 agents, depolarising 0.0, exact joint policy"
+ },
+ {
+  "name": "game_n3_noise00_peragent",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.8483943939208984,
+  "note": "3 agents, depolarising 0.0, per-agent model"
+ },
+ {
+  "name": "game_n3_noise05_exact",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.006428728140962932,
+  "note": "3 agents, depolarising 0.05, exact joint policy"
+ },
+ {
+  "name": "game_n3_noise05_peragent",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.8483943939208984,
+  "note": "3 agents, depolarising 0.05, per-agent model"
+ },
+ {
+  "name": "game_n4_noise00_exact",
+  "states": 1,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.0,
+  "note": "4 agents, depolarising 0.0, exact joint policy"
+ },
+ {
+  "name": "game_n4_noise00_peragent",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.8483943939208984,
+  "note": "4 agents, depolarising 0.0, per-agent model"
+ },
+ {
+  "name": "game_n4_noise05_exact",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.013999978332954055,
+  "note": "4 agents, depolarising 0.05, exact joint policy"
+ },
+ {
+  "name": "game_n4_noise05_peragent",
+  "states": 4,
+  "property": "P=? [ F<=20 \"overload\" ]",
+  "expected": 0.8483943939208984,
+  "note": "4 agents, depolarising 0.05, per-agent model"
+ },
+ {
+  "name": "queue_load08_exact",
+  "states": 362,
+  "property": "P=? [ F<=200 \"overflow\" ]",
+  "expected": 0.4840176906416051,
+  "note": "two-router queue, designed entangled, exact joint policy"
+ },
+ {
+  "name": "queue_load08_peragent",
+  "states": 362,
+  "property": "P=? [ F<=200 \"overflow\" ]",
+  "expected": 0.4629051386842655,
+  "note": "two-router queue, designed entangled, per-agent model"
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "all_assumptions_hold": {
+  "own_component_max_diff": 1.44e-15,
+  "own_component_first_step_diff": 4.44e-16,
+  "joint_chain_max_diff": 0.0283
+ },
+ "T_depends_on_other_action": {
+  "own_component_max_diff": 0.0929,
+  "own_component_first_step_diff": 0.0929,
+  "joint_chain_max_diff": 0.0752
+ },
+ "T_depends_on_observation": {
+  "own_component_max_diff": 0.00271,
+  "own_component_first_step_diff": 4.44e-16,
+  "joint_chain_max_diff": 0.036
+ },
+ "obs_depends_on_other_state": {
+  "own_component_max_diff": 0.000747,
+  "own_component_first_step_diff": 4.44e-16,
+  "joint_chain_max_diff": 0.0396
+ },
+ "policy_signals": {
+  "own_component_max_diff": 0.00123,
+  "own_component_first_step_diff": 4.44e-16,
+  "joint_chain_max_diff": 0.0398
+ }
+}

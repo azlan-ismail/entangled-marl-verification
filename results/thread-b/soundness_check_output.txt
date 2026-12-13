@@ -1,0 +1,7 @@
+P2  max |P_pi - P_prod| (additively separable T):      2.22e-16
+P3  max local-property difference (should be ~0):      9.99e-16
+P3  max joint-property difference (can be > 0):        0.0433
+P5  bound |diff| <= K*eps holds in all trials:         True (max ratio 0.090)
+P5  bound |diff| <= 1-(1-eps)^K holds in all trials:   True (max ratio 0.095)
+T4  collision: exact 0.00 vs product 0.50 | split: exact 1.00 vs product 0.50
+T6  Pr(bad): entangled 0.1464 < best classical 0.2500 (product model 0.5000)

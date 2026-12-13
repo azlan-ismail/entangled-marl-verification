@@ -1,0 +1,1 @@
+{'identity22': 4.02e-16, 'first_sum_viol': 0, 'other_sums_viol': 0, 'eq23_viol': 0, 'recursion_viol': 0, 'bound20_viol': 0, 'bernoulli_viol': 0, 'max_ratio': 1.0, 'cases': 4000, 'attack_best_ratio_in_floating_point': 1.0000001096720794}

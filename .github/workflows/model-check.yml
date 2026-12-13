@@ -1,0 +1,114 @@
+name: Model checker cross-check
+
+# Runs PRISM (and Storm) on the exported Thread B models and compares the results
+# with the values obtained by the project's own solver.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'results/thread-b/prism_models/**'
+      - 'results/thread-b/storm_models/**'
+      - 'src/thread-b/tool/**'
+      - '.github/workflows/model-check.yml'
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  prism:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Get PRISM
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$HOME/prism-dl" && cd "$HOME/prism-dl"
+          if gh release download --repo prismmodelchecker/prism --pattern '*linux64-x86.tar.gz'; then
+            tar xfz *.tar.gz
+            cd prism-*/ && ./install.sh
+          else
+            echo "No binary release asset found; building PRISM from source."
+            git clone --depth 1 https://github.com/prismmodelchecker/prism.git
+            cd prism/prism && make
+          fi
+          echo "PRISM_BIN=$PWD/bin/prism" >> "$GITHUB_ENV"
+      - name: PRISM version
+        run: '"$PRISM_BIN" -version'
+      - name: One model, full PRISM output
+        working-directory: results/thread-b/prism_models
+        run: '"$PRISM_BIN" -importtrans queue_load08_exact.tra -importlabels queue_load08_exact.lab -dtmc overflow200.props'
+      - name: Check all models against expected values
+        run: python3 src/thread-b/tool/prism_check.py results/thread-b/prism_models --prism "$PRISM_BIN" | tee prism_check_output.txt
+      - name: Export long-run (mean wait) models
+        run: |
+          python3 -m pip install --quiet numpy scipy
+          cd src/thread-b/tool && python3 export_longrun_models.py "$RUNNER_TEMP/longrun"
+      - name: Mean wait with PRISM
+        run: |
+          python3 src/thread-b/tool/longrun_check.py "$RUNNER_TEMP/longrun" --checker prism \
+            --cmd "$PRISM_BIN" --extra=-explicit | tee prism_longrun_output.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prism-check-output
+          path: |
+            prism_check_output.txt
+            prism_longrun_output.txt
+
+  storm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Storm version
+        run: docker run --rm movesrwth/storm:stable storm --version
+      - name: Run Storm on all models
+        run: |
+          docker run --rm --mount type=bind,source="$PWD/results/thread-b/storm_models",target=/data -w /data \
+            movesrwth/storm:stable sh run_all.sh | tee storm_output.txt
+      - name: Compare Storm results with expected values
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          lines = open('storm_output.txt').read().split('\n')
+          bad = n = 0
+          for i, l in enumerate(lines):
+              m = re.match(r'(\S+)\s+expected ([-+0-9.eE]+)', l)
+              if not m:
+                  continue
+              n += 1
+              r = re.search(r'Result[^:]*:\s*([-+0-9.eE]+)', lines[i + 1] if i + 1 < len(lines) else '')
+              ok = bool(r) and abs(float(r.group(1).rstrip('.')) - float(m.group(2))) <= 1e-6
+              bad += not ok
+              print('PASS' if ok else 'FAIL', m.group(1))
+          print(f'{n - bad} of {n} models match')
+          sys.exit(1 if bad or n == 0 else 0)
+          PY
+      - name: Export long-run (mean wait) models
+        run: |
+          python3 -m pip install --quiet numpy scipy
+          cd src/thread-b/tool && python3 export_longrun_models.py "$RUNNER_TEMP/longrun"
+      - name: Mean wait with Storm
+        run: |
+          python3 src/thread-b/tool/longrun_check.py "$RUNNER_TEMP/longrun" --checker storm \
+            --cmd "docker run --rm -v $RUNNER_TEMP/longrun:/data -w /data movesrwth/storm:stable storm" \
+            | tee storm_longrun_output.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: storm-output
+          path: |
+            storm_output.txt
+            storm_longrun_output.txt

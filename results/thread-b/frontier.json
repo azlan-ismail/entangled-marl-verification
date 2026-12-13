@@ -1,0 +1,325 @@
+[
+  {
+    "p": 0.05,
+    "classical": {
+      "split_rate": 0.05000000000000001,
+      "P1_overflow": 0.6470319536633908,
+      "mean_wait": 7.404821321316205,
+      "idle_fraction": 0.2566899874560026,
+      "truncation_edge_mass": 0.0012440689380188792
+    },
+    "entangled": {
+      "split_rate": 0.05000000000072042,
+      "P1_overflow": 0.644728316676587,
+      "mean_wait": 7.389469297318416,
+      "idle_fraction": 0.25668739147579833,
+      "truncation_edge_mass": 0.0012217444248131585
+    }
+  },
+  {
+    "p": 0.075,
+    "classical": {
+      "split_rate": 0.075,
+      "P1_overflow": 0.6184118829982741,
+      "mean_wait": 7.152655526255989,
+      "idle_fraction": 0.25840436448877835,
+      "truncation_edge_mass": 0.0010131829657289452
+    },
+    "entangled": {
+      "split_rate": 0.07500000000080619,
+      "P1_overflow": 0.6143831215668671,
+      "mean_wait": 7.12816569505643,
+      "idle_fraction": 0.25840082098272876,
+      "truncation_edge_mass": 0.0009811430263436554
+    }
+  },
+  {
+    "p": 0.1,
+    "classical": {
+      "split_rate": 0.1,
+      "P1_overflow": 0.5920791224921971,
+      "mean_wait": 6.9286807253676495,
+      "idle_fraction": 0.26014963089739956,
+      "truncation_edge_mass": 0.0008387578163760669
+    },
+    "entangled": {
+      "split_rate": 0.10000000000097672,
+      "P1_overflow": 0.5856109111987128,
+      "mean_wait": 6.890613437887651,
+      "idle_fraction": 0.26014512700362297,
+      "truncation_edge_mass": 0.0007961432147785431
+    }
+  },
+  {
+    "p": 0.125,
+    "classical": {
+      "split_rate": 0.12499999999999996,
+      "P1_overflow": 0.5679286652009962,
+      "mean_wait": 6.729830857344861,
+      "idle_fraction": 0.26192394850961165,
+      "truncation_edge_mass": 0.0007045145673956568
+    },
+    "entangled": {
+      "split_rate": 0.12500000000082587,
+      "P1_overflow": 0.5582286101892777,
+      "mean_wait": 6.671952154715603,
+      "idle_fraction": 0.2619185212117983,
+      "truncation_edge_mass": 0.000650995884706963
+    }
+  },
+  {
+    "p": 0.15,
+    "classical": {
+      "split_rate": 0.15,
+      "P1_overflow": 0.5462315569584939,
+      "mean_wait": 6.545005277803389,
+      "idle_fraction": 0.2637266993603118,
+      "truncation_edge_mass": 0.0006029496469859196
+    },
+    "entangled": {
+      "split_rate": 0.15000000000029381,
+      "P1_overflow": 0.5321959853056748,
+      "mean_wait": 6.469340289900935,
+      "idle_fraction": 0.2637201298177975,
+      "truncation_edge_mass": 0.000535859195215146
+    }
+  },
+  {
+    "p": 0.175,
+    "classical": {
+      "split_rate": 0.17499999999999996,
+      "P1_overflow": 0.5241428331183661,
+      "mean_wait": 6.374612522310684,
+      "idle_fraction": 0.2655558228412974,
+      "truncation_edge_mass": 0.0005103870978892703
+    },
+    "entangled": {
+      "split_rate": 0.1750000000003165,
+      "P1_overflow": 0.5074805344970561,
+      "mean_wait": 6.280822591830639,
+      "idle_fraction": 0.2655495367485141,
+      "truncation_edge_mass": 0.00044372218169373614
+    }
+  },
+  {
+    "p": 0.2,
+    "classical": {
+      "split_rate": 0.19999999999999998,
+      "P1_overflow": 0.5013202243097918,
+      "mean_wait": 6.203919385696196,
+      "idle_fraction": 0.26741191548441473,
+      "truncation_edge_mass": 0.00042769853032133417
+    },
+    "entangled": {
+      "split_rate": 0.20000000000027743,
+      "P1_overflow": 0.48401769064160394,
+      "mean_wait": 6.10454980434079,
+      "idle_fraction": 0.2674066128854877,
+      "truncation_edge_mass": 0.0003693448941811049
+    }
+  },
+  {
+    "p": 0.225,
+    "classical": {
+      "split_rate": 0.225,
+      "P1_overflow": 0.4777755824326263,
+      "mean_wait": 6.032953599815219,
+      "idle_fraction": 0.2692954294345887,
+      "truncation_edge_mass": 0.0003544330378091948
+    },
+    "entangled": {
+      "split_rate": 0.22500000000005854,
+      "P1_overflow": 0.4617743625989302,
+      "mean_wait": 5.939137230601602,
+      "idle_fraction": 0.269291445321037,
+      "truncation_edge_mass": 0.0003089398056946728
+    }
+  },
+  {
+    "p": 0.25,
+    "classical": {
+      "split_rate": 0.24999999999999994,
+      "P1_overflow": 0.4575878999256313,
+      "mean_wait": 5.884433539497739,
+      "idle_fraction": 0.27120774190248675,
+      "truncation_edge_mass": 0.0003006821033442622
+    },
+    "entangled": {
+      "split_rate": 0.2500000000008561,
+      "P1_overflow": 0.4407338745498897,
+      "mean_wait": 5.7836160705478665,
+      "idle_fraction": 0.27120426467598313,
+      "truncation_edge_mass": 0.00025966229018850107
+    }
+  },
+  {
+    "p": 0.275,
+    "classical": {
+      "split_rate": 0.275,
+      "P1_overflow": 0.4415208719651105,
+      "mean_wait": 5.760746132256454,
+      "idle_fraction": 0.27314904633289894,
+      "truncation_edge_mass": 0.0002634489638813518
+    },
+    "entangled": {
+      "split_rate": 0.2750000000001509,
+      "P1_overflow": 0.42085629221650556,
+      "mean_wait": 5.637133824598934,
+      "idle_fraction": 0.2731453990812768,
+      "truncation_edge_mass": 0.00021925941347227174
+    }
+  },
+  {
+    "p": 0.3,
+    "classical": {
+      "split_rate": 0.3,
+      "P1_overflow": 0.42524200471021223,
+      "mean_wait": 5.6369739987561935,
+      "idle_fraction": 0.2751187654071738,
+      "truncation_edge_mass": 0.00022961138684882455
+    },
+    "entangled": {
+      "split_rate": 0.3000000000000726,
+      "P1_overflow": 0.402073304096751,
+      "mean_wait": 5.498811747221282,
+      "idle_fraction": 0.2751152532812067,
+      "truncation_edge_mass": 0.00018593393194060343
+    }
+  },
+  {
+    "p": 0.325,
+    "classical": {
+      "split_rate": 0.325,
+      "P1_overflow": 0.408767854469478,
+      "mean_wait": 5.513124172105302,
+      "idle_fraction": 0.27711748776087153,
+      "truncation_edge_mass": 0.00019899877903761616
+    },
+    "entangled": {
+      "split_rate": 0.3250000000000675,
+      "P1_overflow": 0.38431468490750104,
+      "mean_wait": 5.367814647548161,
+      "idle_fraction": 0.27711429753839534,
+      "truncation_edge_mass": 0.0001582907575861703
+    }
+  },
+  {
+    "p": 0.35,
+    "classical": {
+      "split_rate": 0.35,
+      "P1_overflow": 0.39211667876789547,
+      "mean_wait": 5.389203428873459,
+      "idle_fraction": 0.2791458204308228,
+      "truncation_edge_mass": 0.00017143736111849142
+    },
+    "entangled": {
+      "split_rate": 0.3500000000001022,
+      "P1_overflow": 0.36753386272959665,
+      "mean_wait": 5.243481722802693,
+      "idle_fraction": 0.27914305740970835,
+      "truncation_edge_mass": 0.00013527047182642211
+    }
+  },
+  {
+    "p": 0.375,
+    "classical": {
+      "split_rate": 0.375,
+      "P1_overflow": 0.3753085104165056,
+      "mean_wait": 5.26521827210581,
+      "idle_fraction": 0.2812043896116153,
+      "truncation_edge_mass": 0.00014675088721064858
+    },
+    "entangled": {
+      "split_rate": 0.37500000000023215,
+      "P1_overflow": 0.35171550187404377,
+      "mean_wait": 5.125388831234972,
+      "idle_fraction": 0.281202103928889,
+      "truncation_edge_mass": 0.00011606513160591166
+    }
+  },
+  {
+    "p": 0.4,
+    "classical": {
+      "split_rate": 0.4,
+      "P1_overflow": 0.35836522897365325,
+      "mean_wait": 5.141174915527833,
+      "idle_fraction": 0.2832938414404064,
+      "truncation_edge_mass": 0.0001247614177861943
+    },
+    "entangled": {
+      "split_rate": 0.4000000000000401,
+      "P1_overflow": 0.3368673035407211,
+      "mean_wait": 5.01332235774996,
+      "idle_fraction": 0.28329204582939727,
+      "truncation_edge_mass": 0.00010004060819072804
+    }
+  },
+  {
+    "p": 0.425,
+    "classical": {
+      "split_rate": 0.425,
+      "P1_overflow": 0.3413106284044683,
+      "mean_wait": 5.0170792691515835,
+      "idle_fraction": 0.28541484281065144,
+      "truncation_edge_mass": 0.00010529014243648984
+    },
+    "entangled": {
+      "split_rate": 0.42500000000006133,
+      "P1_overflow": 0.32300102462115343,
+      "mean_wait": 4.9071890855600895,
+      "idle_fraction": 0.28541352416315724,
+      "truncation_edge_mass": 8.66759914005562e-05
+    }
+  },
+  {
+    "p": 0.45,
+    "classical": {
+      "split_rate": 0.45,
+      "P1_overflow": 0.3241704794784711,
+      "mean_wait": 4.892936926493855,
+      "idle_fraction": 0.28756808221523084,
+      "truncation_edge_mass": 8.815824782639281e-05
+    },
+    "entangled": {
+      "split_rate": 0.4500000000000964,
+      "P1_overflow": 0.3101075921301383,
+      "mean_wait": 4.806886235099146,
+      "idle_fraction": 0.2875672090026848,
+      "truncation_edge_mass": 7.552150477286052e-05
+    }
+  },
+  {
+    "p": 0.475,
+    "classical": {
+      "split_rate": 0.4749999999999999,
+      "P1_overflow": 0.3069725851054115,
+      "mean_wait": 4.768753153618233,
+      "idle_fraction": 0.28975427061959824,
+      "truncation_edge_mass": 7.318782484492639e-05
+    },
+    "entangled": {
+      "split_rate": 0.4750000000001115,
+      "P1_overflow": 0.2981377282982816,
+      "mean_wait": 4.71217435162201,
+      "idle_fraction": 0.28975379807237733,
+      "truncation_edge_mass": 6.617763437722141e-05
+    }
+  },
+  {
+    "p": 0.5,
+    "classical": {
+      "split_rate": 0.5,
+      "P1_overflow": 0.2926696200364028,
+      "mean_wait": 4.6623606738984895,
+      "idle_fraction": 0.2919742811229642,
+      "truncation_edge_mass": 6.229909153907364e-05
+    },
+    "entangled": {
+      "split_rate": 0.4999999999999976,
+      "P1_overflow": 0.28700233156441707,
+      "mean_wait": 4.622620975882173,
+      "idle_fraction": 0.2919740170025791,
+      "truncation_edge_mass": 5.8295033937849035e-05
+    }
+  }
+]

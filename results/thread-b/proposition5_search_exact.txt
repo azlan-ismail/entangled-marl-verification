@@ -1,0 +1,52 @@
+start  0  n=2 K=10  float ratio 0.999999999091 | exact: eps=2.573e-03 gap=2.543630e-02 bound=2.543630e-02  bound-gap=2.313e-11  exact ratio=0.999999999090559  violates: False
+start  1  n=3 K= 5  float ratio 0.999999999517 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=4.830e-10  exact ratio=0.999999999516988  violates: False
+start  2  n=3 K= 7  float ratio 0.999999999494 | exact: eps=7.962e-01 gap=9.999854e-01 bound=9.999854e-01  bound-gap=5.061e-10  exact ratio=0.999999999493862  violates: False
+start  3  n=2 K= 9  float ratio 0.999999999161 | exact: eps=1.320e-02 gap=1.126822e-01 bound=1.126822e-01  bound-gap=9.452e-11  exact ratio=0.999999999161205  violates: False
+start  4  n=4 K= 7  float ratio 0.999999999318 | exact: eps=9.035e-01 gap=9.999999e-01 bound=9.999999e-01  bound-gap=6.818e-10  exact ratio=0.999999999318207  violates: False
+start  5  n=2 K= 2  float ratio 0.999999999899 | exact: eps=9.268e-03 gap=1.844986e-02 bound=1.844986e-02  bound-gap=1.870e-12  exact ratio=0.999999999898656  violates: False
+start  6  n=4 K=10  float ratio 0.999999999118 | exact: eps=7.533e-01 gap=9.999992e-01 bound=9.999992e-01  bound-gap=8.819e-10  exact ratio=0.999999999118129  violates: False
+start  7  n=4 K=10  float ratio 0.999999998742 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=1.258e-09  exact ratio=0.999999998741872  violates: False
+start  8  n=4 K=10  float ratio 0.999999999104 | exact: eps=9.820e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=8.962e-10  exact ratio=0.999999999103789  violates: False
+start 11  n=2 K= 5  float ratio 1.000000102643 | exact: eps=1.025e-09 gap=5.124140e-09 bound=5.124140e-09  bound-gap=1.542e-17  exact ratio=0.999999996990148  violates: False
+start 12  n=4 K= 5  float ratio 0.999999999517 | exact: eps=9.814e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=4.826e-10  exact ratio=0.999999999517378  violates: False
+start 13  n=4 K= 7  float ratio 0.999999999152 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=8.479e-10  exact ratio=0.999999999152084  violates: False
+start 14  n=3 K= 5  float ratio 0.999999999512 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=4.877e-10  exact ratio=0.999999999512277  violates: False
+start 15  n=4 K= 9  float ratio 0.999999999169 | exact: eps=7.229e-01 gap=9.999904e-01 bound=9.999904e-01  bound-gap=8.310e-10  exact ratio=0.999999999169026  violates: False
+start 16  n=4 K= 7  float ratio 0.999999999355 | exact: eps=9.143e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=6.449e-10  exact ratio=0.999999999355076  violates: False
+start 17  n=4 K= 8  float ratio 0.999999999242 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=7.578e-10  exact ratio=0.999999999242230  violates: False
+start 18  n=4 K=11  float ratio 0.999999999061 | exact: eps=9.599e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=9.392e-10  exact ratio=0.999999999060836  violates: False
+start 19  n=2 K= 9  float ratio 1.000000097706 | exact: eps=1.033e-09 gap=9.295232e-09 bound=9.295233e-09  bound-gap=4.240e-17  exact ratio=0.999999995439008  violates: False
+start 22  n=2 K= 3  float ratio 0.999999999816 | exact: eps=1.209e-03 gap=3.623495e-03 bound=3.623495e-03  bound-gap=6.681e-13  exact ratio=0.999999999815629  violates: False
+start 24  n=3 K= 7  float ratio 0.999999999399 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=6.010e-10  exact ratio=0.999999999399040  violates: False
+start 25  n=4 K=10  float ratio 0.999999998814 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=1.186e-09  exact ratio=0.999999998814490  violates: False
+start 27  n=2 K= 7  float ratio 0.999999999313 | exact: eps=1.852e-03 gap=1.289105e-02 bound=1.289105e-02  bound-gap=8.852e-12  exact ratio=0.999999999313343  violates: False
+start 28  n=3 K=10  float ratio 0.999999999155 | exact: eps=9.534e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=8.453e-10  exact ratio=0.999999999154729  violates: False
+start 29  n=3 K= 3  float ratio 0.999999999399 | exact: eps=3.408e-01 gap=7.135849e-01 bound=7.135849e-01  bound-gap=4.290e-10  exact ratio=0.999999999398795  violates: False
+start 30  n=3 K= 9  float ratio 0.999999999262 | exact: eps=9.837e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=7.381e-10  exact ratio=0.999999999261859  violates: False
+start 31  n=2 K= 9  float ratio 1.000000088578 | exact: eps=1.123e-09 gap=1.010928e-08 bound=1.010928e-08  bound-gap=4.518e-17  exact ratio=0.999999995531178  violates: False
+start 32  n=3 K= 5  float ratio 0.999999999502 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=4.978e-10  exact ratio=0.999999999502159  violates: False
+start 34  n=2 K= 4  float ratio 1.000000103117 | exact: eps=1.010e-09 gap=4.040175e-09 bound=4.040175e-09  bound-gap=9.197e-18  exact ratio=0.999999997723580  violates: False
+start 35  n=4 K= 8  float ratio 0.999999999075 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=9.253e-10  exact ratio=0.999999999074679  violates: False
+start 36  n=4 K= 6  float ratio 0.999999999481 | exact: eps=9.831e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=5.187e-10  exact ratio=0.999999999481273  violates: False
+start 37  n=4 K= 6  float ratio 0.999999998965 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=1.035e-09  exact ratio=0.999999998965183  violates: False
+start 38  n=4 K= 4  float ratio 0.999999999535 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=4.648e-10  exact ratio=0.999999999535170  violates: False
+start 39  n=4 K= 9  float ratio 0.999999999130 | exact: eps=8.869e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=8.704e-10  exact ratio=0.999999999129639  violates: False
+start 40  n=3 K= 3  float ratio 0.999999999491 | exact: eps=5.018e-01 gap=8.763316e-01 bound=8.763316e-01  bound-gap=4.460e-10  exact ratio=0.999999999491117  violates: False
+start 41  n=4 K= 7  float ratio 0.999999988016 | exact: eps=7.631e-01 gap=9.999581e-01 bound=9.999581e-01  bound-gap=1.198e-08  exact ratio=0.999999988015810  violates: False
+start 42  n=2 K= 5  float ratio 0.999999999656 | exact: eps=2.144e-03 gap=1.067207e-02 bound=1.067207e-02  bound-gap=3.670e-12  exact ratio=0.999999999656075  violates: False
+start 43  n=2 K=11  float ratio 0.999999998996 | exact: eps=1.726e-03 gap=1.882356e-02 bound=1.882356e-02  bound-gap=1.890e-11  exact ratio=0.999999998995853  violates: False
+start 45  n=3 K= 9  float ratio 0.999999999302 | exact: eps=9.941e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=6.977e-10  exact ratio=0.999999999302342  violates: False
+start 46  n=3 K= 4  float ratio 0.999999999531 | exact: eps=5.300e-01 gap=9.512234e-01 bound=9.512234e-01  bound-gap=4.463e-10  exact ratio=0.999999999530818  violates: False
+start 47  n=2 K=10  float ratio 0.999999999163 | exact: eps=2.322e-04 gap=2.320006e-03 bound=2.320006e-03  bound-gap=1.943e-12  exact ratio=0.999999999162692  violates: False
+start 48  n=3 K=10  float ratio 0.999999999252 | exact: eps=9.928e-01 gap=1.000000e+00 bound=1.000000e+00  bound-gap=7.485e-10  exact ratio=0.999999999251544  violates: False
+start 49  n=2 K= 8  float ratio 1.000000097894 | exact: eps=1.053e-09 gap=8.423475e-09 bound=8.423475e-09  bound-gap=2.708e-17  exact ratio=0.999999996785084  violates: False
+start 50  n=2 K= 5  float ratio 0.999999999666 | exact: eps=1.633e-03 gap=8.139102e-03 bound=8.139102e-03  bound-gap=2.717e-12  exact ratio=0.999999999666197  violates: False
+start 51  n=4 K= 6  float ratio 0.999999999483 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=5.169e-10  exact ratio=0.999999999483072  violates: False
+start 52  n=2 K=11  float ratio 1.000000109465 | exact: eps=1.024e-09 gap=1.126267e-08 bound=1.126267e-08  bound-gap=2.771e-17  exact ratio=0.999999997539621  violates: False
+start 53  n=4 K= 5  float ratio 0.999999999401 | exact: eps=1.000e+00 gap=1.000000e+00 bound=1.000000e+00  bound-gap=5.990e-10  exact ratio=0.999999999400969  violates: False
+start 55  n=2 K= 5  float ratio 0.999999999565 | exact: eps=5.317e-04 gap=2.655573e-03 bound=2.655573e-03  bound-gap=1.154e-12  exact ratio=0.999999999565318  violates: False
+start 56  n=2 K= 2  float ratio 0.999999999905 | exact: eps=6.302e-03 gap=1.256375e-02 bound=1.256375e-02  bound-gap=1.192e-12  exact ratio=0.999999999905133  violates: False
+start 57  n=2 K= 3  float ratio 0.999999999790 | exact: eps=7.050e-04 gap=2.113382e-03 bound=2.113382e-03  bound-gap=4.437e-13  exact ratio=0.999999999790061  violates: False
+start 58  n=2 K= 3  float ratio 1.000000109672 | exact: eps=1.052e-09 gap=3.155218e-09 bound=3.155218e-09  bound-gap=5.913e-18  exact ratio=0.999999998125888  violates: False
+start 59  n=2 K= 4  float ratio 0.999999999721 | exact: eps=1.069e-03 gap=4.270583e-03 bound=4.270583e-03  bound-gap=1.194e-12  exact ratio=0.999999999720503  violates: False
+WORST float ratio 1.000000109672, n=2, K=3; exact eps=1.051739e-09 gap=3.155217766709e-09 bound=3.155217772622e-09; exact violation: False; exact ratio 0.999999998125888

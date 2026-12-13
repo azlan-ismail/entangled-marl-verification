@@ -1,0 +1,43 @@
+{
+ "load": 0.8,
+ "rows": [
+  {
+   "splitting_rate": 0.1,
+   "objective_entangled": 1.15532,
+   "objective_classical": 1.11618,
+   "objective_uncorrelated_r_half": 2.38095,
+   "relative_margin_over_classical": 0.03507,
+   "threshold_design_objective": 0.9807,
+   "threshold_design_objective_grid_0.01": 0.99
+  },
+  {
+   "splitting_rate": 0.2,
+   "objective_entangled": 1.95113,
+   "objective_classical": 1.85053,
+   "objective_uncorrelated_r_half": 2.38095,
+   "relative_margin_over_classical": 0.05436,
+   "threshold_design_objective": 0.9387,
+   "threshold_design_objective_grid_0.01": 0.94
+  },
+  {
+   "splitting_rate": 0.3,
+   "objective_entangled": 2.56038,
+   "objective_classical": 2.42143,
+   "objective_uncorrelated_r_half": 2.38095,
+   "relative_margin_over_classical": 0.05738,
+   "threshold_design_objective": 0.8817,
+   "threshold_design_objective_grid_0.01": 0.89
+  },
+  {
+   "splitting_rate": 0.35,
+   "objective_entangled": 2.81657,
+   "objective_classical": 2.67024,
+   "objective_uncorrelated_r_half": 2.38095,
+   "relative_margin_over_classical": 0.0548,
+   "threshold_design_objective": 0.8762,
+   "threshold_design_objective_grid_0.01": 0.88
+  }
+ ],
+ "verified_thresholds_source": "results/thread-b/splitting_rate_sweep.json",
+ "verified_raw_keys": "list"
+}

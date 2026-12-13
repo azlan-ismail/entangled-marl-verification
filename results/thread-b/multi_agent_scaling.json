@@ -1,0 +1,330 @@
+{
+ "limit": 3,
+ "K": 20,
+ "games": [
+  {
+   "n": 2,
+   "inputs": 4,
+   "classical_win": 0.75,
+   "classical_overload": 0.22777588881035626,
+   "noise": [
+    {
+     "p": 0.0,
+     "win": 0.8535533905932738,
+     "overload_exact": 0.052968927775390945,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.02,
+     "win": 0.8395526763257801,
+     "overload_exact": 0.06868458141494811,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.05,
+     "win": 0.8190819350104296,
+     "overload_exact": 0.0961713275302184,
+     "win_per_agent": 0.49999999999999994,
+     "overload_per_agent": 0.8483943939208971
+    },
+    {
+     "p": 0.1,
+     "win": 0.7863782463805518,
+     "overload_exact": 0.15127074162627543,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.15,
+     "win": 0.7554423247036404,
+     "overload_exact": 0.2153983952273835,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.2,
+     "win": 0.7262741699796952,
+     "overload_exact": 0.2850608009370249,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208982
+    },
+    {
+     "p": 0.25,
+     "win": 0.6988737822087164,
+     "overload_exact": 0.356730244717775,
+     "win_per_agent": 0.49999999999999994,
+     "overload_per_agent": 0.8483943939208969
+    }
+   ],
+   "max_depolarising_with_advantage": 0.15910358474593517
+  },
+  {
+   "n": 3,
+   "inputs": 4,
+   "classical_win": 0.75,
+   "classical_overload": 0.22777588881035626,
+   "noise": [
+    {
+     "p": 0.0,
+     "win": 1.0,
+     "overload_exact": 0.0,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.02,
+     "win": 0.9705960000000001,
+     "overload_exact": 0.00045608196856322707,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.05,
+     "win": 0.9286875000000003,
+     "overload_exact": 0.006428728140962932,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.1,
+     "win": 0.8644999999999997,
+     "overload_exact": 0.04237390530417288,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.15,
+     "win": 0.8070625000000002,
+     "overload_exact": 0.114834782597486,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.2,
+     "win": 0.7560000000000001,
+     "overload_exact": 0.21414748215015184,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.25,
+     "win": 0.7109375,
+     "overload_exact": 0.32456913092374723,
+     "win_per_agent": 0.49999999999999994,
+     "overload_per_agent": 0.8483943939208969
+    }
+   ],
+   "max_depolarising_with_advantage": 0.20629947401539536
+  },
+  {
+   "n": 4,
+   "inputs": 8,
+   "classical_win": 0.75,
+   "classical_overload": 0.22777588881035626,
+   "noise": [
+    {
+     "p": 0.0,
+     "win": 1.0,
+     "overload_exact": 0.0,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.02,
+     "win": 0.9611840800000009,
+     "overload_exact": 0.0010472204924362,
+     "win_per_agent": 0.49999999999999994,
+     "overload_per_agent": 0.8483943939208971
+    },
+    {
+     "p": 0.05,
+     "win": 0.9072531249999988,
+     "overload_exact": 0.013999978332954055,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.1,
+     "win": 0.8280499999999992,
+     "overload_exact": 0.08346369150049933,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.15,
+     "win": 0.7610031250000002,
+     "overload_exact": 0.20307348435831896,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.2,
+     "win": 0.7047999999999993,
+     "overload_exact": 0.34082608741677356,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.25,
+     "win": 0.658203125,
+     "overload_exact": 0.4694356973829905,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    }
+   ],
+   "max_depolarising_with_advantage": 0.15910358474593517
+  },
+  {
+   "n": 5,
+   "inputs": 16,
+   "classical_win": 0.625,
+   "classical_overload": 0.5621439550164882,
+   "noise": [
+    {
+     "p": 0.0,
+     "win": 1.0,
+     "overload_exact": 0.0,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.02,
+     "win": 0.951960398399996,
+     "overload_exact": 0.0019807075835962347,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.05,
+     "win": 0.8868904687500039,
+     "overload_exact": 0.02507799339008205,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.1,
+     "win": 0.7952449999999963,
+     "overload_exact": 0.13499190929430988,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.15,
+     "win": 0.72185265625,
+     "overload_exact": 0.29627314424534157,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.2,
+     "win": 0.663839999999996,
+     "overload_exact": 0.4536046836606599,
+     "win_per_agent": 0.5,
+     "overload_per_agent": 0.8483943939208984
+    },
+    {
+     "p": 0.25,
+     "win": 0.61865234375,
+     "overload_exact": 0.5795393671524016,
+     "win_per_agent": 0.49999999999999994,
+     "overload_per_agent": 0.8483943939208971
+    }
+   ],
+   "max_depolarising_with_advantage": 0.24214171674429957
+  }
+ ],
+ "extraction": [
+  {
+   "n": 2,
+   "joint_observations": 4,
+   "joint_actions": 4,
+   "table_entries": 16,
+   "per_agent_entries": 8,
+   "density_matrix_entries": 16,
+   "seconds": 0.0002099829999906433,
+   "win": 0.8190819350104296
+  },
+  {
+   "n": 3,
+   "joint_observations": 4,
+   "joint_actions": 8,
+   "table_entries": 32,
+   "per_agent_entries": 12,
+   "density_matrix_entries": 64,
+   "seconds": 0.0002674409999769978,
+   "win": 0.9286875000000003
+  },
+  {
+   "n": 4,
+   "joint_observations": 8,
+   "joint_actions": 16,
+   "table_entries": 128,
+   "per_agent_entries": 16,
+   "density_matrix_entries": 256,
+   "seconds": 0.000792093999990584,
+   "win": 0.9072531249999988
+  },
+  {
+   "n": 5,
+   "joint_observations": 16,
+   "joint_actions": 32,
+   "table_entries": 512,
+   "per_agent_entries": 20,
+   "density_matrix_entries": 1024,
+   "seconds": 0.0024216459999877316,
+   "win": 0.8868904687500039
+  },
+  {
+   "n": 6,
+   "joint_observations": 32,
+   "joint_actions": 64,
+   "table_entries": 2048,
+   "per_agent_entries": 24,
+   "density_matrix_entries": 4096,
+   "seconds": 0.010472449000019424,
+   "win": 0.867545945312488
+  },
+  {
+   "n": 7,
+   "joint_observations": 64,
+   "joint_actions": 128,
+   "table_entries": 8192,
+   "per_agent_entries": 28,
+   "density_matrix_entries": 16384,
+   "seconds": 0.06236407000000099,
+   "win": 0.8491686480468972
+  },
+  {
+   "n": 8,
+   "joint_observations": 128,
+   "joint_actions": 256,
+   "table_entries": 32768,
+   "per_agent_entries": 32,
+   "density_matrix_entries": 65536,
+   "seconds": 0.5883476500000029,
+   "win": 0.8317102156447039
+  },
+  {
+   "n": 9,
+   "joint_observations": 256,
+   "joint_actions": 512,
+   "table_entries": 131072,
+   "per_agent_entries": 36,
+   "density_matrix_entries": 262144,
+   "seconds": 5.8169636079999805,
+   "win": 0.8151247048612432
+  },
+  {
+   "n": 10,
+   "joint_observations": 512,
+   "joint_actions": 1024,
+   "table_entries": 524288,
+   "per_agent_entries": 40,
+   "density_matrix_entries": 1048576,
+   "seconds": 61.87425297500002,
+   "win": 0.799368469619814
+  }
+ ]
+}

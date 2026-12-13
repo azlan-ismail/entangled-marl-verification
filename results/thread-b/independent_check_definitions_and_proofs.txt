@@ -1,0 +1,7 @@
+Raw output of src/thread-b/independent_check_definitions_and_proofs.py
+Run: 1 Dec 2026, Python 3.13.18, NumPy 2.5.3, random seed 20261201 (fixed in the script), 150 instances
+Command: python3 src/thread-b/independent_check_definitions_and_proofs.py
+Two consecutive runs gave identical output.
+
+{'ns_single': 4.44e-16, 'ns_subset': 2.22e-16, 'prop3': 3.89e-16, 'prop4_pi': 4.44e-16, 'prop4_prod': 8.88e-16, 'prop4_joint_gap': 0.0415, 'rem1_viol': 0, 'rem1_ratio': 0.0276, 'rows': 1.55e-15} trials 150
+three agents: single-agent condition violated by 0.0 | pair marginal depends on the third observation by 0.5

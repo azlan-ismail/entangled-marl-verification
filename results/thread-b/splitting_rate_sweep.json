@@ -1,0 +1,107 @@
+[
+ {
+  "kind": "threshold",
+  "rho": 0.8,
+  "p": 0.1,
+  "wait_entangled": 6.890613437887652,
+  "wait_threshold_v": 0.99,
+  "seconds": 55.4
+ },
+ {
+  "kind": "threshold",
+  "rho": 0.8,
+  "p": 0.3,
+  "wait_entangled": 5.49881174722128,
+  "wait_threshold_v": 0.89,
+  "seconds": 373.5
+ },
+ {
+  "kind": "threshold",
+  "rho": 0.8,
+  "p": 0.35,
+  "wait_entangled": 5.243481722755438,
+  "wait_threshold_v": 0.88,
+  "seconds": 405.9
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.6,
+  "p": 0.1,
+  "wait_entangled": 3.078286948666468,
+  "wait_classical_best": 3.091918761537468,
+  "reduction_pct": 0.4408852211958359,
+  "seconds": 9.4
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.6,
+  "p": 0.3,
+  "wait_entangled": 2.399710183918106,
+  "wait_classical_best": 2.462842086626964,
+  "reduction_pct": 2.5633759895390513,
+  "seconds": 13.2
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.6,
+  "p": 0.35,
+  "wait_entangled": 2.272233552085499,
+  "wait_classical_best": 2.339051584773842,
+  "reduction_pct": 2.8566292904054635,
+  "seconds": 12.9
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.7,
+  "p": 0.1,
+  "wait_entangled": 4.353408463914336,
+  "wait_classical_best": 4.375334535370138,
+  "reduction_pct": 0.5011290286160247,
+  "seconds": 17.5
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.7,
+  "p": 0.3,
+  "wait_entangled": 3.43370628112884,
+  "wait_classical_best": 3.5218781102043355,
+  "reduction_pct": 2.503545730899237,
+  "seconds": 24.3
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.7,
+  "p": 0.35,
+  "wait_entangled": 3.263374717395895,
+  "wait_classical_best": 3.3564743660303638,
+  "reduction_pct": 2.7737333428402127,
+  "seconds": 25.2
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.9,
+  "p": 0.1,
+  "wait_entangled": 14.437920604540324,
+  "wait_classical_best": 14.522697029428628,
+  "reduction_pct": 0.5837512461804709,
+  "seconds": 132.9
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.9,
+  "p": 0.35,
+  "wait_entangled": 11.170343888159778,
+  "wait_classical_best": 11.4720938539782,
+  "reduction_pct": 2.630295477523341,
+  "seconds": 197.7
+ },
+ {
+  "kind": "benefit",
+  "rho": 0.9,
+  "p": 0.3,
+  "wait_entangled": 11.67618304045165,
+  "wait_classical_best": 11.961990483690386,
+  "reduction_pct": 2.3892966946297243,
+  "seconds": 196.1
+ }
+]

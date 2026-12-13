@@ -1,0 +1,42 @@
+{
+  "params": {
+    "T": 3,
+    "K": 20,
+    "m": 12
+  },
+  "models": {
+    "exact_entangled": {
+      "win_prob": 0.8535533905932733,
+      "fail_prob_per_round": 0.1464466094067267,
+      "collision_prob_per_round": 0.6767766952966365,
+      "P1_overload": 0.052968927775391375,
+      "P2_collisions": 0.8353426272689319
+    },
+    "product_of_marginals": {
+      "win_prob": 0.4999999999999996,
+      "fail_prob_per_round": 0.5000000000000004,
+      "collision_prob_per_round": 0.4999999999999996,
+      "P1_overload": 0.8483943939208994,
+      "P2_collisions": 0.2517223358154287
+    },
+    "best_shared_randomness": {
+      "win_prob": 0.75,
+      "fail_prob_per_round": 0.25,
+      "collision_prob_per_round": 1.0,
+      "P1_overload": 0.22777588881035626,
+      "P2_collisions": 1.0
+    }
+  },
+  "crosscheck": {
+    "dp_vs_bruteforce_K14_abs_diff": 1.4224732503009818e-15,
+    "monte_carlo_40k": {
+      "P1": 0.05465,
+      "P2": 0.835925
+    }
+  },
+  "noise": {
+    "classical_P1_bound": 0.22777588881035626,
+    "min_visibility_beating_classical_on_grid": 0.71,
+    "analytic_threshold_1_over_sqrt2": 0.7071067811865475
+  }
+}

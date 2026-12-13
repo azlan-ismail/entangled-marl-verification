@@ -1,0 +1,133 @@
+{
+ "p": 0.2,
+ "rows": [
+  {
+   "rho": 0.6,
+   "qo": 15,
+   "split_rate_entangled": 0.20000000000013235,
+   "P1_entangled": 0.3543058017956119,
+   "P1_product": 0.3647150018517764,
+   "P1_classical_best": 0.37627579034286834,
+   "P1_threshold_v": 0.94,
+   "wait_entangled": 2.6978301538401483,
+   "edge_mass": 3.927712234161256e-05,
+   "wait_product": 2.427828815839202,
+   "wait_classical_best": 2.739950861764758,
+   "wait_threshold_v": 0.95
+  },
+  {
+   "rho": 0.6,
+   "qo": 20,
+   "split_rate_entangled": 0.20000000000013235,
+   "P1_entangled": 0.08272036090868416,
+   "P1_product": 0.08973925578647222,
+   "P1_classical_best": 0.09165571706273758,
+   "P1_threshold_v": 0.94
+  },
+  {
+   "rho": 0.6,
+   "qo": 25,
+   "split_rate_entangled": 0.20000000000013235,
+   "P1_entangled": 0.017330175820249434,
+   "P1_product": 0.01980992877561326,
+   "P1_classical_best": 0.019920207338735875,
+   "P1_threshold_v": 0.94
+  },
+  {
+   "rho": 0.7,
+   "qo": 15,
+   "split_rate_entangled": 0.20000000000062929,
+   "P1_entangled": 0.6102470142787215,
+   "P1_product": 0.5992021382246325,
+   "P1_classical_best": 0.6303980277113261,
+   "P1_threshold_v": 0.94,
+   "wait_entangled": 3.8352951258032166,
+   "edge_mass": 6.211418102801194e-05,
+   "wait_product": 3.5118505343785063,
+   "wait_classical_best": 3.896655312458436,
+   "wait_threshold_v": 0.94
+  },
+  {
+   "rho": 0.7,
+   "qo": 20,
+   "split_rate_entangled": 0.20000000000062929,
+   "P1_entangled": 0.22885348061075955,
+   "P1_product": 0.2268632825133031,
+   "P1_classical_best": 0.24446343793422573,
+   "P1_threshold_v": 0.94
+  },
+  {
+   "rho": 0.7,
+   "qo": 25,
+   "split_rate_entangled": 0.20000000000062929,
+   "P1_entangled": 0.07247320620267819,
+   "P1_product": 0.07308676767148213,
+   "P1_classical_best": 0.07964975653244692,
+   "P1_threshold_v": 0.94
+  },
+  {
+   "rho": 0.8,
+   "qo": 15,
+   "split_rate_entangled": 0.20000000000027746,
+   "P1_entangled": 0.8378462764745169,
+   "P1_product": 0.8169021542582199,
+   "P1_classical_best": 0.848736777316689,
+   "P1_threshold_v": 0.94,
+   "wait_entangled": 6.104549804340789,
+   "edge_mass": 0.0003693448941811046,
+   "wait_product": 5.675343039083496,
+   "wait_classical_best": 6.203919446716532,
+   "wait_threshold_v": 0.94
+  },
+  {
+   "rho": 0.8,
+   "qo": 20,
+   "split_rate_entangled": 0.20000000000027746,
+   "P1_entangled": 0.48401769064160355,
+   "P1_product": 0.4629051386842678,
+   "P1_classical_best": 0.5013202334812698,
+   "P1_threshold_v": 0.94
+  },
+  {
+   "rho": 0.8,
+   "qo": 25,
+   "split_rate_entangled": 0.20000000000027746,
+   "P1_entangled": 0.22797712044978571,
+   "P1_product": 0.21637048020957908,
+   "P1_classical_best": 0.24101594060605763,
+   "P1_threshold_v": 0.94
+  },
+  {
+   "rho": 0.9,
+   "qo": 15,
+   "split_rate_entangled": 0.20000000000008536,
+   "P1_entangled": 0.9596880247498369,
+   "P1_product": 0.9470964723861229,
+   "P1_classical_best": 0.9628742927739276,
+   "P1_threshold_v": 0.94,
+   "wait_entangled": 12.879140890404836,
+   "edge_mass": 0.0007433771128796512,
+   "wait_product": 12.142104598547073,
+   "wait_classical_best": 13.089663357489359,
+   "wait_threshold_v": 0.94
+  },
+  {
+   "rho": 0.9,
+   "qo": 20,
+   "split_rate_entangled": 0.20000000000008536,
+   "P1_entangled": 0.766714273670841,
+   "P1_product": 0.7374430707163881,
+   "P1_classical_best": 0.7774897097287066,
+   "P1_threshold_v": 0.94
+  },
+  {
+   "rho": 0.9,
+   "qo": 25,
+   "split_rate_entangled": 0.20000000000008536,
+   "P1_entangled": 0.5137719773034688,
+   "P1_product": 0.484278437401111,
+   "P1_classical_best": 0.5274188747730004,
+   "P1_threshold_v": 0.94
+  }
+ ]
+}
